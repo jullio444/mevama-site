@@ -1,10 +1,10 @@
 #EXTM3U
 #EXTINF:-1 group-title="Apple sample streams",Apple Sample 1
-https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/gear4/prog_index.m3u8
 #EXTINF:-1 group-title="Apple sample streams",Apple Sample 2
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/gear4/prog_index.m3u8
 #EXTINF:-1 group-title="Apple sample streams",Apple Sample 3
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/gear5/prog_index.m3u8
 #EXTINF:-1 tvg-logo="https://devimages-cdn.apple.com/wwdc-services/images/D35E0E85-CCB6-41A1-B227-7995ECD83ED5/8247/8247_wide_900x506_2x.jpg" group-title="Technology",Meet SwiftData (2023)
 https://devstreaming-cdn.apple.com/videos/wwdc/2023/10187/5/1D820D6D-4F01-48EB-8F22-901F4A4B69FE/downloads/wwdc2023-10187_sd.mp4
 #EXTINF:-1 tvg-logo="https://devimages-cdn.apple.com/wwdc-services/images/D35E0E85-CCB6-41A1-B227-7995ECD83ED5/8170/8170_wide_900x506_2x.jpg" group-title="Technology",Design with SwiftUI (2023)
